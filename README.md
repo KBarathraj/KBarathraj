@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-I am currently exploring Deeplearning and Cyber Security
+I am currently exploring Cyber Security concepts and participating in Capture the Flag Events.
 <!--
 **KBarathraj/KBarathraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
